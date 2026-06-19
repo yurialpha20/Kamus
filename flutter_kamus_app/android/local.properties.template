@@ -1,0 +1,9 @@
+# This file is used by the gradle build system to determine which Android SDK to use.
+# Location of the SDK. This is only used by Gradle.
+# For customization when using a locally built SDK (i.e. source builds).
+
+sdk.dir=/path/to/android/sdk
+flutter.sdk=/path/to/flutter
+flutter.buildMode=release
+flutter.versionName=1.0.0
+flutter.versionCode=1
